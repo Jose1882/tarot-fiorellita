@@ -1,0 +1,53 @@
+body {
+    background: linear-gradient(135deg,#7b2cbf, #c77dff);}
+    {
+    font-family:Arial,sans-serif;
+    color: white;
+    text-aling: center;
+    margin: 0;
+    padding: 0;
+}
+.contenedor {
+    background: rgb(247, 2, 214);
+    margin: 50px auto;
+    padding: 30px;
+    width: 80%;
+    max-width: 600pz;
+    border-radius: 15px;
+}
+h1 {
+    font-size: 36px;
+}
+h2 {
+    margin-top: 30px;
+}
+ul {
+    list-style:none;
+    padding: 0;
+}
+li {
+    font-size: 18px;
+    margin: 10px;
+}
+.descripcion{
+    font-size: 18px;
+}
+.contacto {
+    margin-top: 30px;
+    font-weight: bold;
+}
+.tarot-img {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.texto {
+    width: 45%;
+}
